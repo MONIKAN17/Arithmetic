@@ -1,0 +1,48 @@
+#include<stdio.h>
+int main(){
+    int choice;
+    double a,b,res;
+    printf("1.Addition\n");
+    printf("2.Substraction\n");
+    printf("3.Multiplication\n");
+    printf("4.Division\n");
+    while(1){
+        printf("Enter choice:");
+        scanf("%d",&choice);
+        if(choice==5)
+        {
+            printf("Exiting...");
+            break;
+        }
+        printf("Enter A:");
+        scanf("%lf",&a);
+        printf("Enter B:");
+        scanf("%lf",&b);
+        switch(choice){
+            case 1:
+            res=a+b;
+            printf("Result is:%.2lf",res);
+            break;
+            case 2:
+            res=a-b;
+            printf("Result is:%.2lf",res);
+            break;
+            case 3:
+            res=a*b;
+            printf("Result is:%.2lf",res);
+            break;
+            case 4:
+            if(b!=0){
+            res=a/b;}
+            else{
+                printf("Infinity");
+            }
+            printf("Result is:%.2lf",res);
+            break;
+            default:
+             printf("Invalid choice");
+             break;
+        }
+    }
+    return 0;
+}
